@@ -1,0 +1,196 @@
+
+body{
+    box-sizing: border-box;
+    font-family: "Cormorant Garamond", serif;
+    margin: 0;
+    }
+.inicio{
+ background-color: rgb(226, 132, 144);
+ width: 60%;
+ height: 20%;
+}
+.inicio input{
+    width: 50%;
+    margin-left: 5%;
+    border: 1px solid black;
+    padding-bottom:1%;
+    margin-top: -20%;
+}
+.inicio img{
+    width: 30%;
+    margin-left: 1%;
+    padding-top:1%;
+    position:relative;
+}
+
+.barradenavegação {
+    background-color: rgb(226, 132, 144);
+}
+
+.anuncio{ 
+    background-color: rgb(255, 255, 255);
+}
+
+.novidades{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(219, 219, 219);
+    margin-top: 6%;
+    margin-right: 2%;
+    margin-left: 2%;
+    width: 20.5%;
+    height: 50%;
+    float: left;
+    text-align: center;
+    box-shadow: 2.5px 2.5px 4px rgba(0, 0, 0, 0.3)
+}
+#containernovidades{
+    background-color:rgb(255, 255, 255);
+}
+#itens{ 
+    width: 12%;
+    height: 10%;
+    background-color: rgb(226, 132, 144);
+    float: left;
+    border-top: 1px solid black;
+    text-align: center;
+}
+
+#itens2{ 
+    background-color:rgb(226, 132, 144);
+    float: left;
+    text-align: center;
+    border-top: 1px solid black;
+    color: rgb(226, 132, 144);
+    margin-top: 1%;
+     width:26%;
+     padding-right:2%;
+     
+}
+#itens2 input{
+    height: 2%;
+    width: 60%;
+   
+}
+.novidades img{
+    width: 95%;
+    height: 350px;
+}
+.novidades h1{
+    border-bottom: 1px solid rgb(219, 219, 219);
+    margin-bottom: 2%;
+}
+
+.carousel-container {
+            width: 100%;
+            overflow: hidden;
+            margin-top: 5%;
+        }
+        .carousel {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-item {
+            
+            box-sizing: border-box;
+            padding: 10px;
+        }
+        .carousel-item img {
+            width: auto;
+            height: 500px;
+            margin: 0 auto;
+           
+            opacity: 0.6;
+            transition: background-color 2.0s ease;
+        }
+        .nav-buttons {
+            position: absolute;
+            top: 60%;
+            transform: translateY(-50%);
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+        }
+        .nav-buttons button {
+            background: rgba(255, 130, 207, 0.7);
+            border: none;
+            cursor:pointer;
+            border-radius: 15%;
+            padding: 10px;
+        }
+        .carousel-item img:hover{
+            opacity:0.9;
+            width: auto;
+            height: 500px;
+            transform: scale(1.1);
+          
+     }
+
+    
+     .novidades:hover{
+        background-color:rgb(219, 219, 219);
+        width: auto;
+        transform: scale(1.1);
+    }
+   .efeito{
+    margin-top: 2%;
+    background-color: rgb(252, 194, 218);
+   }
+  
+  #footer{
+    margin-top:50%;
+    background-color: rgb(226, 132, 144);
+    border-top: 1px solid rgb(219, 219, 219);
+     }
+
+     .contatos{ 
+        margin-top: 2%;
+        display:flex;
+        margin-left: 1vh;
+        background-color: rgb(226, 132, 144);;
+     }
+     .contatos img{
+        width: 8%;
+        margin-left: 2vh;
+        padding-bottom: 4%;
+        background-color: rgb(226, 132, 144);
+     }
+     .esquerda h2{
+        margin-left:4%;
+    }
+
+    .navegacao img{
+        width: 4%;
+        margin-left:22%;
+        height: 30%;
+        padding-top:6%;
+
+    }
+    .navegacao{
+        height: 40%;
+        width:40%;
+        margin-left:15%;
+        float:right;
+        background-color: rgb(226, 132, 144);
+        margin-top:-12vh;
+        padding-bottom: 2%;
+
+    }
+    .direita{
+        float: right;
+        width: 60%;
+        background-color: rgb(226, 132, 144);
+        padding-bottom: 3%;
+    }
+   .esquerda{
+    width: 40%;
+    float: left;
+    background-color: rgb(226, 132, 144);
+    padding-bottom: 1%;
+   }
+   
+   .direita p{
+    margin-top: 4%;
+    margin-left: 30%;
+    text-align: center;
+   }
+  

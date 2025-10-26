@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaBov</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="inicio"> <img src="/Testegpt/image/2-removebg-preview 1.png" style="width:10%"> 
+        <button class="login">Login</button>
+    </div>
+    
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Projeto</a></li>
+                <li><a href="#">Sobre Nós</a></li>
+                <li><a href="#">Tecnologia</a></li>
+                <li><a href="#">Entrar em Contato</a></li>
+            </ul>
+    </header>
+
+    <section class="projeto">
+        <h1>Projeto ConectaBov</h1>
+        <p>Uma abordagem inovadora para a gestão pecuária...</p>
+        <div class="carousel" id="carousel1">
+            <div class="carousel-container">
+                <img src="/Testegpt/image/AgroNeo - propaganda 1.png" alt="Vacas no pasto">
+                
+            </div>    
+        </div>
+    </section>
+
+    <section class="solucoes">
+        <h2>Soluções</h2>
+        <div class="icones">
+            <div>Monitoramento
+                <img src="image/monitor 2.png">
+            </div>
+            <div>Saúde 
+                <img src="image/farmacia 2.png">
+            </div>
+            <div>Segurança
+                <img src="image/escudo 2.png">
+            </div>
+            <div>Tecnologia
+                <img src="image/o-circuito 2.png">
+            </div>
+        </div>
+    </section>
+
+    <section class="tecnologia">
+        <h2>Tecnologias</h2>
+        <div class="carousel" id="carousel2">
+            <div class="carousel-container">
+                <img src="tech1.jpg" alt="Tecnologia 1">
+                <img src="tech2.jpg" alt="Tecnologia 2">
+                <img src="tech3.jpg" alt="Tecnologia 3">
+            </div>
+            <button class="prev" onclick="moveSlide('carousel2', -1)">&#10094;</button>
+            <button class="next" onclick="moveSlide('carousel2', 1)">&#10095;</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 ConectaBov - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

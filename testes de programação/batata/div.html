@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Site oficial</title>
+<style>
+    *{box-sizing: border-box ;}
+    body{ margin: 0px;}
+
+.topo{
+        background-color: rgb(255, 238, 142);
+        padding: 20px;
+        text-align:center;
+        font-family:monospace; 
+        font-size: 20px;
+        background: url("../img/lol-topo.jpg")  top  no-repeat;  
+        color:rgb(15, 12, 12) 
+    }
+
+.menu{
+        background-color: #333;
+        overflow: hidden;
+      
+    }
+
+
+.menu a{
+        color:white;
+        padding: 14px 20px;
+        float:left;
+        display:block;
+        text-decoration: none;
+        border-left: 1px solid white;
+        border-right:1px solid white;
+       
+        
+        font-family:monospace;
+    }
+
+.coluna-50{
+        float:left;
+        width:50%;
+        padding-left:20px;
+        padding-right:20px;
+        padding-top:20px;
+        padding-bottom:182px;
+        background-color: rgb(255, 252, 215);
+        border-right:2px #333 solid;
+       
+        margin:0;
+        font-family:monospace; 
+        border-bottom: 1px solid #333;
+        font-size:14px;
+    }
+
+
+.final{ 
+        float:right;
+        width: 100%;
+        font-size:15px ;
+        margin:0px;
+        background-color: #333;
+        color:white;
+        font-family:monospace;
+        border-bottom: 1px solid #333;
+        border-top:1px solid #333;
+    }
+
+.coluna-60{
+        float:right;
+        width:50%;
+        padding-top:50px;
+        padding-bottom:50px;
+        padding-right:20px;
+        padding-left:30px;
+        font-family:monospace; 
+        background-color:#585858;
+        margin:0px;
+        border-left:2px #333 solid;
+        border-bottom:23px solid #585858;
+        
+        
+        
+    }
+
+.pesquisa{
+       float: right;
+       padding: 14px 26px;
+       border-left:2px solid white;
+       border-right:2px solid white;
+       
+     
+  
+    }
+     
+
+.coluna-60 img{
+       border: 2px solid rgb(255, 255, 255)
+    }
+
+</style>
+
+</head>
+
+<body>
+   
+<header class="topo"> <!-- tag semantica para topo-->
+    <h1 style="text-decoration:underline;"> <img src="/img/lol-logo.png" width="70px"> O que é Lol</h1>
+        <p><b>League of Legends é um jogo eletrônico do gênero multiplayer online battle arena desenvolvido e publicado pela 
+        Riot Games. Foi lançado em outubro de 2009 para Microsoft Windows. No jogo, duas equipes de cinco jogadores batalham em um combate 
+        jogador contra jogador (PvP), com cada equipe ocupando e defendendo sua metade do mapa(e a sua vai ser inutil). Cada um dos dez jogadores controla um personagem, conhecido como "campeão", 
+        com habilidades únicas e diferentes estilos de jogo.</b></p>
+
+</header>
+
+<nav class="menu"> <!-- nav é a tag semantica para menu-->
+        <a style="border-left:2px solid" href="/batata/Formulário.html"target="_blank"> <img src="/img/adicionar-usuario.png"> Deixe-nos conhecer você</a>
+      
+        <a href="/aulas html/Lux.html"target="_blank"> <img src="/img/estrela.png"> Sobre a Luxanna Crownguard</a>
+    
+        <a style="border-right:2px solid white" href="https://www.leagueoflegends.com/pt-br/"target="_blank"> <img src="/img/controle.png"> Site Oficial Riot Games</a>
+       
+    <form class=" pesquisa" >
+            <label for="campo-nome"><img src="/img/procurar.png">
+        
+            </label>
+                <input type="text"  placeholder="Pesquisar..."  id=" campo-nome" required>
+    </form>
+           
+</nav>
+
+
+
+<section class="coluna-50"> <!-- tag semantica para cada seção do site-->
+    <h1 style="border:50px; text-decoration:underline; "> Qual meu campeão favorito?</h1>
+
+        <p> &nbsp;Atualmente gosto muito de jogar de lux, ela é uma campae muito versatil<q>Vamos iluminar isso aqui!</q>, 
+        é  uma campeã muito divertida de jogar, um mago de poke muito versátil, podendo atuar como suporte também ( memso todo mundo odiando ela como sup), mas também tem outras que eu jogo bastante como:</p>
+             <ul> <!--usada para criar listas--> <li><!--usada para adicionar itens na lista--> Ahri </li> <li> Lissandra</li> <li> Nami</li> <li> Zoe</li> <li> <del>Yasuo</del> <!-- tag del é usada para riscar a palavra--></li>
+        </ul>
+
+<br><br><br>
+        
+    <h2 style="text-decoration:underline;"> Um pouco sobre os campeõs que eu jogo:</h2>
+
+        <p> A maioria deles são focados em magos e suportes, gosto mais dessas funções</p>
+
+    <table width="80%" border="3"  style="text-align: left;"> 
+        <tr> 
+             <th> Campeão </th>
+             <th>Lane </th>
+            <th>Função </th>
+        </tr>
+        <tr>
+            <td> Lux </td>
+            <td> MID </td>
+            <td> Mago </td>
+        </tr>
+        <tr>
+            <td> Ahri</td>
+            <td> MID</td>
+            <td> Assassino</td>
+        </tr>
+        <tr>
+            <td>Lissandra</td>
+            <td> MID</td>
+            <td> Mago</td>
+        </tr>
+        <tr>
+            <td>Nami</td>
+            <td> SUP</td>
+            <td>Mago</td>
+        </tr>
+        <tr>
+            <td> Zoe</td>
+            <td> MID</td>
+            <td>Mago </td>
+        </tr>
+</table>
+        
+<br><br><br><br>
+        
+    <h2 style="text-decoration:underline; background-color: rgb(255, 252, 215);">Se o jogo da raiva, então por que jogar?</h2>
+        <p style="background-color: rgb(255, 252, 215);"> Infelizmente essa porcaria de jogo é <b>VICIANTE</b>, então fica dificil para de jogar mesmo que ele te dê raiva. Por conter trolls em algumas partidas, as vezes fica dificil nao se estressas jogando, mas a jogabilidade e tudo que cerce o jogo torna ele bem divertido e um bom passatempo em alguns momentos</p>
+         
+</section>
+
+<section class="coluna-60">
+    
+    <img class="imagens1" src="/img/i465599.jpeg" width="650" >
+<br><br><br><br><br><br>
+    <iframe classe="imagens1" width="650" height="350" src="https://www.youtube.com/embed/ZHhqwBwmRkI?si=vyLLjeGnzg20i91b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+    
+</section>
+
+<footer class=" final"> <img style="padding-top:2px;" src="/img/do-utilizador.png" width="20">  Site feito por João Victor
+<br>
+    <img style="padding-left:2px;"src= "/img/envelope.png" widht="20"> euamokpoppakas@gmail.com
+<br>
+    <img src="/img/chamada-telefonica.png" width="18"> (19) 99929-7230
+    
+    <address> <img src="/img/marcador.png" width="18"> Rua Paulo Coelh0, 227, Campinas-SP </address>
+
+</footer> 
+    
+</body>
+
+</html>

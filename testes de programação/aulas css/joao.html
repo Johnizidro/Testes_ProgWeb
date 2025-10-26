@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo CSS</title>
+<style>
+*{ padding: 10px;}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200; 1.300;1.400;1.500;1.600;1.700;1.800;1.900&family=Protesto+Guerrilha&display=swap');
+
+body{background-color: rgb(228, 224, 224); 
+}
+ 
+h1{ color: rgb(0, 0, 0); 
+    font-size:40px; 
+    text-align: center;
+    border:3px  dashed black;
+    border-radius:10px ;
+    background-color: crimson;
+    margin-top:50px;
+    margin-bottom:50px;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-family:"Protest-Guerrilla",sans-serif; 
+}
+
+.center{ 
+    color:rgb(70, 70, 70);
+    text-align: center; 
+}
+
+#batata{ 
+    color:black;
+    background-color: grey; 
+}
+
+.exemploback{
+    height: 500px;
+    background: gray url("../img/fundo.jpg") no-repeat  center;
+    background-size:cover; 
+     
+}   
+
+.botao{
+    margin-left:50%;
+    background:brown;
+    padding:20px;
+    border-radius:10px;
+    text-decoration:none; 
+}
+
+.botao:hover{
+    background:blue; 
+}
+
+a.botao-1{
+    background-color: green;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+    border:1px solid greenyellow;
+    border-radius:5px;
+}
+a.botao-1:hover{
+    background-color: rgb(12, 255, 12);
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    border:1px solid rgb(91, 151, 0);
+ }
+
+</style>
+
+</head>
+
+<body>
+    <h1> Meu primeiro site com CSS</h1>
+    <h2 style="color: brown;"> CSS inline</h2>
+        <p class="center">&nbsp;Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus magni quisquam cupiditate ducimus maxime eius labore earum, enim soluta asperiores. Architecto saepe tempore officia deleniti sunt cumque culpa beatae rem!</p>
+        <p id="batata">Aliquid vero doloremque voluptatibus odit, illo laudantium quidem voluptas quia, enim assumenda possimus optio. Aspernatur alias rerum vitae, culpa, beatae saepe earum accusamus reiciendis, numquam cum dolores officiis incidunt ad!</p>
+        <p>Maxime illum dolor officia, dolorem voluptatum accusamus, explicabo odit corporis, voluptates quo omnis sunt nihil eos commodi quasi similique ea aliquam optio. Iure porro nam eligendi, reiciendis quibusdam saepe doloribus!</p>
+
+
+<div class="exemploback">
+    <p> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim tempore eum quas sunt voluptatem? Tenetur eveniet, quod illum nam temporibus voluptates expedita minus ullam quos rerum velit enim dolorem cum.</p>
+<a class=" botao-1" href="/aulas css/joao.html"> link</a>
+
+</div>
+
+<br> <br> <br>
+<a class="botao" style="color:black" href="/aulas html/Lux.html"> Link</a>
+
+</body>
+
+</html>

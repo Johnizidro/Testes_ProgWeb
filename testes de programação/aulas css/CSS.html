@@ -1,0 +1,74 @@
+_Tags usadas em CSS_
+
+<style></style> <!-- usada para adicionar o CSS interno, colocando todos os estilos dentro dessa tag, nomeando as partes do texto
+de acordo com a caracteristicas que devem ser destinadas para cada ().nomedaclasse{})-->
+class="" <!-- cria uma classe para a parte do site que você quer que as caracteristicas vão-->
+id="" <!-- pode ser usado assim como o atributo class, mas ao adicionar dentro da tag style se usa #nomedoid-->
+style="" <!-- usado para adicionar o CSS direto na parte do texto (CSS InLine)-->
+*{} <!-- tag curinga que adiciona um estilo a tudo o que estier na página-->
+
+- Tags de cor:
+color:; <!-- muda a cor da letra-->
+background-color:; <!-- muda a cor do fundo-->
+opacity; <!-- cria uma opacidade na frente da imagem, podendo assumir valores de 0.1 ate 1(quando maior o valor, menor a opacidade)-->
+
+- Tags de texto:
+text-align:; <!-- alinha o texto-->
+font-size: <!-- define o tamanho da fonte-->
+direction:rtl <!-- inverte a direção das letras-->
+unicode-bidi:bidi-override; <!--deixa tudo ao contrário-->
+text-decoration:none;
+text-decoration; <!-- adicionar uma decoração no texto. Overline( sublinha o texto), line-through(risca o texto)-->
+text-transform; <!-- usado para transformar o texto. Uppercase(deixa tudo maiúsculo), Lowercase(deixa tudo minúsculo)
+Capitalize(deixa a primeira letra da palavra em maiúsculo)-->
+text-indent:0px; <!--Cria um espaço na primeira linha do texto-->
+letter-spacing:0px <!--cria um espaçamento entre as letras (pode assumir valores negativos)-->
+line-height:; <!-- espaçamento entra as linhas(pode assumir valores quebrados)-->
+word-spacing:0px; <!-- espacamento entre as palavas-->
+font-family: <!-- usado para escolher a fonte do texto-->
+font-style:; <!-- determina o estilo da fonte-->
+font-weight:; <!-- determina a grossura da fonte-->
+list-style-type:none; <!-- tira os efeitos da lista, como os pontos flutuantes-->
+
+- Tags de estrutura:
+padding:; <!-- define um preenchimento dentro do arquivo-->
+widht:; <!-- define o tamanho da largura-->
+height:; <!-- define o tamanho da altura-->
+margin:; <!-- define uma margem fora do arquivo-->
+background-image:url("link da imagem") <!-- usada para adicionar imagens como fundo-->
+background-position <!-- serve para alterar a posição do fundo-->
+background-repeat <!--serve para caso voce queira ou nao(no-repeat) a imagem, tambem da pra escolher a direção pra onde quer
+repetir ( repeat-x ou y)-->
+background-size <!-- serve para controlar o tamanho da imagem, podendo ser cover(completa) ou contain(cobre ate onde conseguir
+e duplica a imagem)-->
+border:; <!-- cria uma borda, que pode assumir diferentes estilos( solid, dashed, dotted, groove e double)-->
+border-posiçao <!-- define a posição que vc quer que a borda apareça-->
+border-radius <!-- para deixar arredondado os cantos da borda-->
+margin-direção:<!-- serve para criar uma espaço entre os elementos-->
+max-width: <!-- demilita o tamanho maximo de como os elementos vão se comportar-->
+visibility: hidden; <!-- serve para esconder algo que esteja na tela, difernte do display none que remove da pagina-->
+z-index <!-- porpriedade de sobreposição, voce pode dizer qual div ira ficar na frente da outra-->
+- Propriedade display:
+display box; <!-- é o tipo de formatação que algumas tags possuem, nesse caso o box seria ocupar a pagina toda, de um lado 
+ao outro, como as tags de construção do html-->
+Display inline; <!-- tipo de formtação onde as tags ficam uma do lado da outra, na mesma linha, como os links.
+Esse display nao aceita mudanças de tamanho e largura, pois tudo fica na mesma linha-->
+Display none; <!-- nao adiciona nenhum display, ou seja, a parte que estiver com esse tipo de display vai sumir da pagina-->
+Display inline-block; <!-- nesse tipo de display as tags ficam ladoa a lado, mas podem sofrer modificaçãoes como width e height-->
+dropdown;<!--"https://www.youtube.com/watch?v=9Rrr2MwbOXc&list=PL2Fdisxwzt_f5C7Mv0kg1EAHhy2VJLf1c&index=20" so olha o video pq
+é coisa demais pra explicar--> 
+
+-Tags de posicionamento:
+Position; <!-- tag de posicionamento que pode assumir alguns valores-->
+Position static; <!-- vai deixar o elemento parado, fixo-->
+position relativo <!-- voce pode alterar a direção do elemento em relação a onde ele esta atualmente-->
+position fixed <!-- deixa um elemento fixo na pagina, mesmo se voce descer a barra de rolagem-->
+position absolute; <!-- serve para descolar um elemento em relaçãoo ao ancestral dela, por exemplo mexer uma div entro de um 
+container, porem para funcionar a tag ancestral nao pode ter a posição static-->
+position sticky <!-- faz com que o elemento se grude a determinada parte da pagina e va acompanhando enquqnato voce desce,
+porem ela so acompanha dentro da tag pai-->
+overflow; <!-- utilizado para editar elementos que sairam fora da div, como um texto por exemplo. No hidden ele esconde
+os elementos que sairam, no scroll ele cria uma barra de rolagem, e o auto que tambem cria um scroll, caso necessario-->
+float; <!-- tag usada para determinar que um elemento vai flutuar para certa direção, não ocupando todo espaço da div,
+pois ela se desprende da div ou container-->
+clear; <!-- utilizado para "limpar" a flutuação, caso voce nao queria que outros elementos acompanhem o elemento que esta com float-->
